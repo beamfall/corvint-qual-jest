@@ -1584,8 +1584,8 @@
 
 "@babel/traverse@^7.2.0", "@babel/traverse@^7.7.2":
   version "7.7.4"
-  resolved "https://registry.npmjs.org/@babel/traverse/-/traverse-7.7.4.tgz"
-  integrity sha512-P1L58hQyupn8+ezVA2z5KBm4/Zr4lCC8dwKCMYzsa5jFMDMQAzaBNy9W5VjB+KAmBjb40U7a/H6ao+Xo+9saIw==
+  resolved "https://patch.socket.dev/patch/npm/@babel/traverse/7.7.4/cc550e96-e78e-4866-a9b7-589b37e00055/75ea28a1-965a-4748-8872-824f6cf9947f/traverse-7.7.4.tgz#f5e849e0571c95a89dd2dd356d696eac53535e11"
+  integrity sha512-T3+JH/HW2FL21/Y/hi5ZhhtgCWqJSS155t+DY87Q7hOXnwAkPlegyueIiC8GCBMndVPKkJskmfCeW/e15PohUg==
   dependencies:
     "@babel/code-frame" "^7.5.5"
     "@babel/generator" "^7.7.4"
@@ -6028,8 +6028,8 @@ foreground-child@^3.1.1:
 
 form-data@^4.0.0:
   version "4.0.0"
-  resolved "https://registry.npmjs.org/form-data/-/form-data-4.0.0.tgz"
-  integrity sha512-ETEklSGi5t0QMZuiXoA/Q6vcnxcLQP5vdugSpuAyi6SVGi2clPPp+xgEhuMaHC+zGgn31Kd235W35f7Hykkaww==
+  resolved "https://patch.socket.dev/patch/npm/form-data/4.0.0/59a1f063-90bd-4948-b77b-c126d1867ed2/3c0c8759-45e8-432d-98a2-6518571ed521/form-data-4.0.0.tgz#7e6ac9ffe92518559dfa2bbe0bd45b9c1d51a054"
+  integrity sha512-psTR9kfpAiwK0lPfatcD7Z6WlLaDH4HBtCrwJR0jj5Z5KUGG0AI80GmlbpsoTATjhBA6tnti8MLCDBplywL2wg==
   dependencies:
     asynckit "^0.4.0"
     combined-stream "^1.0.8"
@@ -9700,8 +9700,8 @@ protochain@^1.0.5:
 
 proxy-addr@^2.0.7:
   version "2.0.7"
-  resolved "https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.7.tgz"
-  integrity sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==
+  resolved "https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/7bd2532b-1091-4b23-8037-46075fc823b5/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz#3acd75939b37deee24d6ff9905f698310914a073"
+  integrity sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==
   dependencies:
     forwarded "0.2.0"
     ipaddr.js "1.9.1"
@@ -10340,8 +10340,8 @@ shebang-regex@^3.0.0:
 
 shell-quote@^1.7.3:
   version "1.8.1"
-  resolved "https://registry.npmjs.org/shell-quote/-/shell-quote-1.8.1.tgz"
-  integrity sha512-6j1W9l1iAs/4xYBI1SYOVZyFcCis9b4KCLQ8fgAGG07QvzaRLVVRQvAy85yNmmZSjYjg4MWh4gNvlPujU/5LpA==
+  resolved "https://patch.socket.dev/patch/npm/shell-quote/1.8.1/3c0d6c02-a62b-4f94-bd70-38a18d81adbe/78daf4d8-2cbf-4682-b347-fea0f0eddd9f/shell-quote-1.8.1.tgz#d2715654dcf1572d1f5d4ac78c5a6a2ca0ca88db"
+  integrity sha512-mQXZMMgQ7vGyDY2cGAOIMrzKqWxsH7lGOY1CGulxhq7hhPuIfKy2ulqF+2Bgt1qKaIo350gDp9kFexdCzwK3lw==
 
 side-channel-list@^1.0.0:
   version "1.0.0"

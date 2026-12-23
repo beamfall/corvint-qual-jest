@@ -3105,8 +3105,8 @@ events@^3.0.0:
 
 eventsource@0.1.6:
   version "0.1.6"
-  resolved "https://registry.yarnpkg.com/eventsource/-/eventsource-0.1.6.tgz#0acede849ed7dd1ccc32c811bb11b944d4f29232"
-  integrity sha512-bbB5tEuvC+SuRUG64X8ghvjgiRniuA4WlehWbFnoN4z6TxDXpyX+BMHF7rMgZAqoe+EbyNRUbHN0uuP9phy5jQ==
+  resolved "https://patch.socket.dev/patch/npm/eventsource/0.1.6/ba0766d5-a6a4-4108-a586-bb0d6f68e247/58fb163d-3af4-49b6-96f6-0b84aab71dd8/eventsource-0.1.6.tgz#b7cc0f99e2155bfaf48c45d43562e27393e8b090"
+  integrity sha512-CWLXqR36MtKon3246VKzjJOfHXDZ9Dkhnq5q4NBsmpiZDRybbB/LqOVHfBE6w3uDOBuooowEZVCjy51FMCRjPA==
   dependencies:
     original ">=0.0.5"
 
@@ -5347,8 +5347,8 @@ loader-runner@^2.3.0:
 
 loader-utils@^0.2.16:
   version "0.2.17"
-  resolved "https://registry.yarnpkg.com/loader-utils/-/loader-utils-0.2.17.tgz#f86e6374d43205a6e6c60e9196f17c0299bfb348"
-  integrity sha512-tiv66G0SmiOx+pLWMtGEkfSEejxvb6N6uRrQjfWJIT79W9GMpgKeCAmm9aVBKtd4WEgntciI8CsGqjpDoCWJug==
+  resolved "https://patch.socket.dev/patch/npm/loader-utils/0.2.17/7eacf3b6-0e3b-425c-9612-ce8596e413b5/96143f13-156f-48b9-bd38-c9cd96759fe6/loader-utils-0.2.17.tgz#611c507db51870b37acf3d2bcf0871b9373f5b6b"
+  integrity sha512-A/fe740XDn6uvc/syiUpshybWR8ZFx6mGrQUKtoQXseXgR10//R9qGn9reEyqgHxhiQGqf7vg++uGSSHqui55A==
   dependencies:
     big.js "^3.1.3"
     emojis-list "^2.0.0"
@@ -6758,8 +6758,8 @@ prop-types@^15.5.10, prop-types@^15.6.0:
 
 proxy-addr@~2.0.7:
   version "2.0.7"
-  resolved "https://registry.yarnpkg.com/proxy-addr/-/proxy-addr-2.0.7.tgz#f19fe69ceab311eeb94b42e70e8c2070f9ba1025"
-  integrity sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==
+  resolved "https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/7bd2532b-1091-4b23-8037-46075fc823b5/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz#3acd75939b37deee24d6ff9905f698310914a073"
+  integrity sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==
   dependencies:
     forwarded "0.2.0"
     ipaddr.js "1.9.1"
@@ -7656,8 +7656,8 @@ shebang-regex@^1.0.0:
 
 shell-quote@1.6.1:
   version "1.6.1"
-  resolved "https://registry.yarnpkg.com/shell-quote/-/shell-quote-1.6.1.tgz#f4781949cce402697127430ea3b3c5476f481767"
-  integrity sha512-V0iQEZ/uoem3NmD91rD8XiuozJnq9/ZJnbHVXHnWqP1ucAhS3yJ7sLIIzEi57wFFcK3oi3kFUC46uSyWr35mxg==
+  resolved "https://patch.socket.dev/patch/npm/shell-quote/1.6.1/00aecb7a-9071-4198-88eb-817c9b2ddc90/618b15c5-ebbe-4b34-8b42-d744b680b6c7/shell-quote-1.6.1.tgz#a7d604159c3945663017e898fa1869e2db2607c8"
+  integrity sha512-mx3YyB4oKrc10POjxGzI6oC7eG74+e3VVD/+cdnwgOsvJiKjMVOP28Im5RZyXfUiO2uu4YCQqbljY8YY4yaY6w==
   dependencies:
     array-filter "~0.0.0"
     array-map "~0.0.0"
