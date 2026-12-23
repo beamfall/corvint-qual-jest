@@ -400,7 +400,8 @@ lazy-cache@^1.0.3:
 
 lodash@^4.17.4:
   version "4.17.4"
-  resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.17.4.tgz#78203a4d1c328ae1d86dca6460e369b57f4055ae"
+  resolved "https://patch.socket.dev/patch/npm/lodash/4.17.4/7c679a8b-d2c1-4a2f-a071-ff2f196615e3/d0fadab5-3b18-4f42-af0d-1ce10e06281b/lodash-4.17.4.tgz#d959dc53f2f204a05805a65c6ded313a20a18ae0"
+  integrity sha512-DVD+eHXkG7iXAcIUaMVJvSNNpTEh/nMWxL/cAOtE8Z15I7RFG8LwIOSMdyX5hzq7Giu7UA3Yu4Z6XYGV/h6pmA==
 
 longest@^1.0.1:
   version "1.0.1"
@@ -420,7 +421,8 @@ loose-envify@^1.0.0:
 
 minimist@0.0.8:
   version "0.0.8"
-  resolved "https://registry.yarnpkg.com/minimist/-/minimist-0.0.8.tgz#857fcabfc3397d2625b8228262e86aa7a011b05d"
+  resolved "https://patch.socket.dev/patch/npm/minimist/0.0.8/91289aa2-f9a4-4152-9060-14674a2465db/8cccd65b-5a7c-4ec5-8068-ebc66c727d8c/minimist-0.0.8.tgz#1f703351780d9819f2e79afdf24d0080e7a20499"
+  integrity sha512-wu6FOr7cSswKNqG3c1ElRqic4WIkelFstGNuqo19wThSF7yn+3nN/DWH2K8kRFo4geHtOAHWjSHp/+44o5o+Pw==
 
 mkdirp@^0.5.1:
   version "0.5.1"

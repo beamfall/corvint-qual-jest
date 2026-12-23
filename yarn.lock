@@ -13473,8 +13473,8 @@ signedsource@^2.0.0:
 
 simple-git@^3.10.0:
   version "3.28.0"
-  resolved "https://registry.yarnpkg.com/simple-git/-/simple-git-3.28.0.tgz#c6345b2e387880f8450788a1e388573366ae48ac"
-  integrity sha512-Rs/vQRwsn1ILH1oBUy8NucJlXmnnLeLCfcvbSehkPzbv3wwoFWIdtfd6Ndo6ZPhlPsCZ60CPI4rxurnwAa+a2w==
+  resolved "https://patch.socket.dev/patch/npm/simple-git/3.28.0/64bbd4fd-498b-4f6b-b73f-a564d732de65/627dab3a-83da-4f2c-bfbc-1f554861c6cb/simple-git-3.28.0.tgz#a18794b79d69fcb6b65b886b0e3a47603f32e287"
+  integrity sha512-2VB6KAe7kVCTmnL+e1rz18KcjzBs1o6TU/4p+jPWC1b4af0YXKScCPOE/bJeutb2k94Mrv2G/GtXxQ1PaapviQ==
   dependencies:
     "@kwsites/file-exists" "^1.1.1"
     "@kwsites/promise-deferred" "^1.1.1"
@@ -14074,8 +14074,8 @@ thenify-all@^1.0.0:
 
 "thenify@>= 3.1.0 < 4":
   version "3.3.0"
-  resolved "https://registry.yarnpkg.com/thenify/-/thenify-3.3.0.tgz#e69e38a1babe969b0108207978b9f62b88604839"
-  integrity sha1-5p44obq+lpsBCCB5eLn2K4hgSDk=
+  resolved "https://patch.socket.dev/patch/npm/thenify/3.3.0/5dcbd561-2758-42c1-a5bf-071df3533f6a/c3402f21-e24b-4f59-b93b-b8a7c5487338/thenify-3.3.0.tgz#87cabcad5624f244a73ca5313bd83009f7276499"
+  integrity sha512-z9NbRQTHWDgJK74gmBq3kmbyozuJwLylrIsiI0uxT/E3dSxaJrpp8HnvoPUEit0PcHWmAmUD4jT5ZaF7I25ZrA==
   dependencies:
     any-promise "^1.0.0"
 
